@@ -28,8 +28,8 @@ void usercontrol(void)
             turn = 0;
         }
 
-        leftMotor.spin(forward, (fwd + turn) * 0.12 * DRIVE_SCALE, volt);
-        rightMotor.spin(forward, (fwd - turn) * 0.12 * DRIVE_SCALE, volt);
+        leftFront.spin(forward, (fwd + turn) * 0.12 * DRIVE_SCALE, volt);
+        rightFront.spin(forward, (fwd - turn) * 0.12 * DRIVE_SCALE, volt);
 
         // ---- Arm: L1 up, L2 down ----
         if (Controller1.ButtonL1.pressing())
